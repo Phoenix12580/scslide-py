@@ -1,0 +1,14 @@
+{
+  "input_genes": 500,
+  "samples": 48,
+  "tested": 446,
+  "R_positive": 71,
+  "python_positive": 71,
+  "fdr05_disagreements": 0,
+  "effect_spearman": 0.9999995942111515,
+  "p_spearman": 0.9999993236852526,
+  "beta_Traj_max_abs": 8.746375749946189e-05,
+  "adj_pval_max_abs": 0.0007671156572194859,
+  "p_Traj_max_abs": 0.0003447167548252805,
+  "avg_log2FC_max_abs": 5.329070518200751e-15
+}
